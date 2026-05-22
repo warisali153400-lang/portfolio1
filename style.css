@@ -5,3 +5,44 @@
     font-family:"Poppins", sans-serif; ;
 }
 
+.btn-create{
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    /* display: inline-block; */
+    font-size: 16px;
+    margin: 4px 2px;
+    margin-top: 20px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.btn-save{
+    background-color: #008CBA;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    display: none;
+    text-align: center;
+    text-decoration: none;
+    /* display: inline-block; */
+    font-size: 16px;
+    /* margin: 4px 2px; */
+    margin-top: 20px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.text-note{
+    width: 70%;
+    margin-top: 20px;
+    margin: 5px;
+    height: 200px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    
+}
