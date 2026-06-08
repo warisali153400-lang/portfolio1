@@ -1,21 +1,68 @@
-<!DOCTYPE html>
+<!-- <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Notes</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
    <div class="container">
    <h1>My Notes</h1>
-   <button class="btn-create" onclick="createNote()">Create Notes</button>
-   <button class="btn-save" onclick="saveNote()" id="savebtn">Save Notes</button><br>
-   <textarea id="textNote" class="text-note">Add your notes here...</textarea>
+   
+   <button class="btn-create" onclick="createNote()"> <i class="bi bi-card-text"></i> Create Notes</button>
+   <button class="btn-save" onclick="saveNote()" id="savebtn"> <i class="bi bi-bookmark-check-fill"></i> Save Notes</button><br>
+   <textarea id="textNote" class="text-note" placeholder="Add your notes here..."></textarea>
    <p id="message"></p>
    </div>
 
    <script src="script.js"></script>
+</body>
+</html> -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notes App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>📝 My  Notes</h1>
+
+        <div class="notes-layout">
+
+            <div class="creat-notes">
+
+                <h2>Create Notes</h2>
+
+                <textarea  id="text" placeholder="Enter your text here"></textarea><br>
+
+                <button class="savebtn" onclick="savebtn()"> Save Note</button>
+            </div>
+
+            <div class="Saved-notes"> 
+
+                <h2>Saved Notes</h2>
+
+                <div id="notesContainer"></div>
+
+            </div>
+
+        </div>
+
+    </div> 
+<!-- 
+    <div class="New-Notes">
+        <h2>New Notes</h2>
+    </div> -->
+
+    <script src="script.js"></script>
 </body>
 </html>
 
